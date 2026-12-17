@@ -1,0 +1,262 @@
+{
+ "developpeur-full-stack": {
+  "public": {
+   "salaire": 2500,
+   "formations": 85
+  },
+  "alternance": {
+   "salaire": 2550,
+   "formations": 33
+  },
+  "prive": null
+ },
+ "data-analyst": {
+  "public": {
+   "salaire": 2770,
+   "formations": 19
+  },
+  "alternance": {
+   "salaire": 2900,
+   "formations": 3
+  },
+  "prive": null
+ },
+ "technicien-cybersecurite": {
+  "public": {
+   "salaire": 1930,
+   "formations": 7
+  },
+  "alternance": {
+   "salaire": 1980,
+   "formations": 3
+  },
+  "prive": null
+ },
+ "webmarketeur": {
+  "public": {
+   "salaire": 1610,
+   "formations": 4
+  },
+  "alternance": null,
+  "prive": null
+ },
+ "chef-produit-marketing": {
+  "public": {
+   "salaire": 2190,
+   "formations": 30
+  },
+  "alternance": {
+   "salaire": 2250,
+   "formations": 23
+  },
+  "prive": {
+   "salaire": 2540,
+   "formations": 40
+  }
+ },
+ "charge-communication": {
+  "public": {
+   "salaire": 1900,
+   "formations": 19
+  },
+  "alternance": {
+   "salaire": 2310,
+   "formations": 7
+  },
+  "prive": null
+ },
+ "commercial-b2b": {
+  "public": {
+   "salaire": 1850,
+   "formations": 11
+  },
+  "alternance": {
+   "salaire": 1850,
+   "formations": 9
+  },
+  "prive": null
+ },
+ "acheteur": {
+  "public": {
+   "salaire": 2460,
+   "formations": 16
+  },
+  "alternance": {
+   "salaire": 2540,
+   "formations": 9
+  },
+  "prive": null
+ },
+ "comptable": {
+  "public": {
+   "salaire": 1800,
+   "formations": 6
+  },
+  "alternance": {
+   "salaire": 1770,
+   "formations": 4
+  },
+  "prive": null
+ },
+ "auditeur-financier": {
+  "public": {
+   "salaire": 2520,
+   "formations": 45
+  },
+  "alternance": {
+   "salaire": 2560,
+   "formations": 21
+  },
+  "prive": {
+   "salaire": 2540,
+   "formations": 40
+  }
+ },
+ "controleur-de-gestion": {
+  "public": {
+   "salaire": 2470,
+   "formations": 17
+  },
+  "alternance": {
+   "salaire": 2510,
+   "formations": 11
+  },
+  "prive": {
+   "salaire": 2540,
+   "formations": 39
+  }
+ },
+ "conseiller-bancaire": {
+  "public": {
+   "salaire": 2060,
+   "formations": 26
+  },
+  "alternance": {
+   "salaire": 2060,
+   "formations": 22
+  },
+  "prive": null
+ },
+ "charge-rh": {
+  "public": {
+   "salaire": 2190,
+   "formations": 28
+  },
+  "alternance": {
+   "salaire": 2300,
+   "formations": 15
+  },
+  "prive": null
+ },
+ "juriste": {
+  "public": {
+   "salaire": 2180,
+   "formations": 36
+  },
+  "alternance": {
+   "salaire": 2480,
+   "formations": 8
+  },
+  "prive": null
+ },
+ "ingenieur-genie-civil": {
+  "public": {
+   "salaire": 2440,
+   "formations": 24
+  },
+  "alternance": {
+   "salaire": 2470,
+   "formations": 4
+  },
+  "prive": {
+   "salaire": 2780,
+   "formations": 3
+  }
+ },
+ "conducteur-de-travaux": {
+  "public": {
+   "salaire": 2000,
+   "formations": 26
+  },
+  "alternance": {
+   "salaire": 1970,
+   "formations": 20
+  },
+  "prive": null
+ },
+ "architecte": {
+  "public": {
+   "salaire": 2040,
+   "formations": 18
+  },
+  "alternance": null,
+  "prive": null
+ },
+ "ingenieur-mecanique": {
+  "public": {
+   "salaire": 2480,
+   "formations": 40
+  },
+  "alternance": {
+   "salaire": 2540,
+   "formations": 9
+  },
+  "prive": null
+ },
+ "automaticien": {
+  "public": {
+   "salaire": 2080,
+   "formations": 6
+  },
+  "alternance": {
+   "salaire": 2140,
+   "formations": 5
+  },
+  "prive": null
+ },
+ "technicien-maintenance": {
+  "public": {
+   "salaire": 2190,
+   "formations": 7
+  },
+  "alternance": {
+   "salaire": 2240,
+   "formations": 6
+  },
+  "prive": null
+ },
+ "charge-qhse": {
+  "public": null,
+  "alternance": null,
+  "prive": null
+ },
+ "responsable-logistique": {
+  "public": null,
+  "alternance": null,
+  "prive": null
+ },
+ "infirmiere": {
+  "public": null,
+  "alternance": null,
+  "prive": null
+ },
+ "psychologue": {
+  "public": {
+   "salaire": 2190,
+   "formations": 40
+  },
+  "alternance": null,
+  "prive": null
+ },
+ "professeur-des-ecoles": {
+  "public": {
+   "salaire": 2290,
+   "formations": 29
+  },
+  "alternance": null,
+  "prive": {
+   "salaire": 2130,
+   "formations": 5
+  }
+ }
+}

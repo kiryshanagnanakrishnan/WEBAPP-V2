@@ -1,0 +1,50 @@
+{
+ "Auvergne-Rhône-Alpes": {
+  "3": 1.015,
+  "5": 0.988
+ },
+ "Bourgogne-Franche-Comté": {
+  "3": 1.008,
+  "5": 0.94
+ },
+ "Bretagne": {
+  "3": 0.988,
+  "5": 0.956
+ },
+ "Centre-Val de Loire": {
+  "3": 0.994,
+  "5": 1.0
+ },
+ "Grand Est": {
+  "3": 1.0,
+  "5": 0.97
+ },
+ "Hauts-de-France": {
+  "3": 1.0,
+  "5": 0.973
+ },
+ "Normandie": {
+  "3": 0.995,
+  "5": 0.996
+ },
+ "Nouvelle-Aquitaine": {
+  "3": 0.989,
+  "5": 0.966
+ },
+ "Occitanie": {
+  "3": 0.969,
+  "5": 0.968
+ },
+ "Pays de la Loire": {
+  "3": 0.99,
+  "5": 0.995
+ },
+ "Provence-Alpes-Côte d'Azur": {
+  "3": 1.005,
+  "5": 0.985
+ },
+ "Île-de-France": {
+  "3": 1.034,
+  "5": 1.076
+ }
+}

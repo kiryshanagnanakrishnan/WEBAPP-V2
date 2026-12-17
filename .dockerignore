@@ -1,0 +1,8 @@
+node_modules
+.next
+.venv
+.env*
+.git
+pipeline/donnees
+pipeline/journaux
+**/__pycache__

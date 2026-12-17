@@ -1,0 +1,1141 @@
+[
+ {
+  "id": "developpeur-full-stack",
+  "titre": "Développeur full-stack",
+  "categorie": "Numérique",
+  "code_rome": "M1805",
+  "reference": [
+   "Master LMD",
+   "INFORMATIQUE"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "M2X90"
+  ],
+  "libelles": [
+   "INFORMATIQUE",
+   "METHODES INFORMATIQUES APPLIQUEES A LA GESTION DES ENTREPRISES-MIAGE",
+   "METIERS DE L'INFORMATIQUE : APPLICATIONS WEB",
+   "METIERS DE L'INFORMATIQUE : CONCEPTION, DEVELOPPEMENT ET TEST DE LOGICIELS",
+   "DIPLOME DE PARIS-DAUPHINE, MENTION SYSTEMES D'INFORMATION, RESEAUX ET NUMERIQUE"
+  ],
+  "specialites": [
+   "INFORMATIQUE"
+  ],
+  "competences": [
+   "JavaScript et TypeScript",
+   "Framework front (React, Vue)",
+   "API et bases de données SQL",
+   "Git et revue de code",
+   "Tests et déploiement continu"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École d'informatique privée",
+    "duree": 2,
+    "frais": 9500
+   }
+  }
+ },
+ {
+  "id": "data-analyst",
+  "titre": "Data analyst",
+  "categorie": "Numérique",
+  "code_rome": "M1403",
+  "reference": [
+   "Master LMD",
+   "MATHEMATIQUES APPLIQUEES, STATISTIQUE"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "M2X90",
+   "L5X93"
+  ],
+  "libelles": [
+   "MATHEMATIQUES APPLIQUEES, STATISTIQUE",
+   "ECONOMETRIE, STATISTIQUES",
+   "MATHEMATIQUES ET INFORMATIQUE APPLIQUEES AUX SCIENCES HUMAINES ET SOCIALES -MIASHS"
+  ],
+  "specialites": [
+   "MATHEMATIQUES APPLIQUEES"
+  ],
+  "competences": [
+   "SQL avancé",
+   "Python ou R",
+   "Statistiques appliquées",
+   "Visualisation (Power BI, Tableau)",
+   "Présenter un résultat à un métier"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École data privée",
+    "duree": 2,
+    "frais": 10500
+   }
+  }
+ },
+ {
+  "id": "technicien-cybersecurite",
+  "titre": "Technicien cybersécurité",
+  "categorie": "Numérique",
+  "code_rome": "M1810",
+  "reference": [
+   "Licence professionnelle",
+   "METIERS DE L'INFORMATIQUE : ADMINISTRATION ET SECURITE DES SYSTEMES ET DES RESEAUX"
+  ],
+  "csp": "intermediaires",
+  "bmo": [
+   "M1X81"
+  ],
+  "libelles": [
+   "METIERS DE L'INFORMATIQUE : ADMINISTRATION ET SECURITE DES SYSTEMES ET DES RESEAUX",
+   "METIERS DES RESEAUX INFORMATIQUES ET TELECOMMUNICATIONS",
+   "RESEAUX ET TELECOMMUNICATION"
+  ],
+  "specialites": [
+   "SECURITE INFORMATIQUE",
+   "INFORMATIQUE ET RESEAUX",
+   "INFORMATIQUE ET CYBERSECURITE"
+  ],
+  "note": "InserSup ne publie presque rien sous l'intitulé cybersécurité. Le classement couvre les diplômes réseaux et sécurité des systèmes.",
+  "competences": [
+   "Administration Linux et Windows",
+   "Réseaux TCP/IP",
+   "Supervision et analyse de journaux",
+   "Gestion des vulnérabilités",
+   "Scripts Python ou Bash"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor cybersécurité privé",
+    "duree": 1,
+    "frais": 8500
+   }
+  }
+ },
+ {
+  "id": "webmarketeur",
+  "titre": "Webmarketeur",
+  "categorie": "Marketing et communication",
+  "code_rome": "E1101",
+  "reference": [
+   "Licence professionnelle",
+   "E-COMMERCE ET MARKETING NUMERIQUE"
+  ],
+  "csp": "intermediaires",
+  "bmo": [
+   "R3X83"
+  ],
+  "libelles": [
+   "E-COMMERCE ET MARKETING NUMERIQUE",
+   "METIERS DU NUMERIQUE : CONCEPTION, REDACTION ET REALISATION WEB",
+   "CREATION NUMERIQUE"
+  ],
+  "competences": [
+   "Référencement naturel",
+   "Campagnes payantes",
+   "Mesure d'audience",
+   "Rédaction web",
+   "Emailing et automatisation"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor digital privé",
+    "duree": 1,
+    "frais": 8000
+   }
+  }
+ },
+ {
+  "id": "chef-produit-marketing",
+  "titre": "Chef de produit marketing",
+  "categorie": "Marketing et communication",
+  "code_rome": "M1703",
+  "reference": [
+   "Master LMD",
+   "MARKETING, VENTE"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "R4X90",
+   "R3X83"
+  ],
+  "libelles": [
+   "MARKETING, VENTE",
+   "DIPLOME DE PARIS-DAUPHINE, MENTION MARKETING ET STRATEGIE"
+  ],
+  "privees": "commerce",
+  "competences": [
+   "Étude de marché",
+   "Positionnement et prix",
+   "Pilotage d'un lancement",
+   "Analyse des ventes",
+   "Coordination d'équipes"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École de commerce privée",
+    "duree": 3,
+    "frais": 13000
+   }
+  }
+ },
+ {
+  "id": "charge-communication",
+  "titre": "Chargé de communication",
+  "categorie": "Marketing et communication",
+  "code_rome": "E1103",
+  "reference": [
+   "Master LMD",
+   "INFORMATION, COMMUNICATION"
+  ],
+  "csp": "intermediaires",
+  "bmo": [
+   "U0X80",
+   "U0X90"
+  ],
+  "libelles": [
+   "INFORMATION, COMMUNICATION",
+   "COMMUNICATION DES ORGANISATIONS",
+   "METIERS DE LA COMMUNICATION : CHARGE DE COMMUNICATION"
+  ],
+  "competences": [
+   "Écriture multi-supports",
+   "Relations presse",
+   "Création graphique de base",
+   "Organisation d'événements",
+   "Réseaux sociaux"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École de communication privée",
+    "duree": 2,
+    "frais": 9000
+   }
+  }
+ },
+ {
+  "id": "commercial-b2b",
+  "titre": "Commercial B2B",
+  "categorie": "Commerce",
+  "code_rome": "D1402",
+  "reference": [
+   "Licence professionnelle",
+   "TECHNICO-COMMERCIAL"
+  ],
+  "csp": "intermediaires",
+  "bmo": [
+   "R2X80",
+   "R4X91"
+  ],
+  "libelles": [
+   "TECHNICO-COMMERCIAL",
+   "COMMERCIALISATION DE PRODUITS ET SERVICES",
+   "MANAGEMENT DES ACTIVITES COMMERCIALES",
+   "MANAGEMENT ET COMMERCE INTERNATIONAL"
+  ],
+  "competences": [
+   "Prospection",
+   "Négociation",
+   "Outil CRM",
+   "Réponse aux appels d'offres",
+   "Suivi de portefeuille"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor commerce privé",
+    "duree": 1,
+    "frais": 8500
+   }
+  }
+ },
+ {
+  "id": "acheteur",
+  "titre": "Acheteur",
+  "categorie": "Commerce",
+  "code_rome": "M1101",
+  "reference": [
+   "Master LMD",
+   "GESTION DE PRODUCTION, LOGISTIQUE, ACHATS"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "R3X82",
+   "R4X90"
+  ],
+  "libelles": [
+   "GESTION DE PRODUCTION, LOGISTIQUE, ACHATS"
+  ],
+  "competences": [
+   "Analyse de coûts",
+   "Négociation fournisseurs",
+   "Droit des contrats",
+   "Gestion des risques d'approvisionnement",
+   "Anglais professionnel"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École de commerce privée",
+    "duree": 3,
+    "frais": 13000
+   }
+  }
+ },
+ {
+  "id": "comptable",
+  "titre": "Comptable",
+  "categorie": "Finance et gestion",
+  "code_rome": "M1203",
+  "reference": [
+   "Licence professionnelle",
+   "METIERS DE LA GESTION ET DE LA COMPTABILITE : COMPTABILITE ET PAIE"
+  ],
+  "csp": "intermediaires",
+  "bmo": [
+   "L4X81"
+  ],
+  "libelles": [
+   "METIERS DE LA GESTION ET DE LA COMPTABILITE : COMPTABILITE ET PAIE",
+   "METIERS DE LA GESTION ET DE LA COMPTABILITE : RESPONSABLE DE PORTEFEUILLE CLIENTS EN CABINET D'EXPERTISE",
+   "DIPLOME DE COMPTABILITE ET DE GESTION",
+   "COMPTABILITE-CONTROLE-AUDIT",
+   "DIPLOME DE PARIS-DAUPHINE, MENTION CONTROLE, AUDIT, REPORTING FINANCIER"
+  ],
+  "competences": [
+   "Comptabilité générale",
+   "Déclarations fiscales",
+   "Paie",
+   "Tableur avancé",
+   "Logiciel comptable"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor comptabilité privé",
+    "duree": 1,
+    "frais": 7000
+   }
+  }
+ },
+ {
+  "id": "auditeur-financier",
+  "titre": "Auditeur financier",
+  "categorie": "Finance et gestion",
+  "code_rome": "M1202",
+  "reference": [
+   "Master LMD",
+   "COMPTABILITE-CONTROLE-AUDIT"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "L5X90"
+  ],
+  "libelles": [
+   "COMPTABILITE-CONTROLE-AUDIT",
+   "FINANCE",
+   "DIPLOME DE PARIS-DAUPHINE, MENTION FINANCE",
+   "DIPLOME DE PARIS-DAUPHINE, MENTION ECONOMIE ET FINANCE",
+   "DIPLOME DE PARIS-DAUPHINE, MENTION CONTROLE, AUDIT, REPORTING FINANCIER"
+  ],
+  "privees": "commerce",
+  "competences": [
+   "Normes comptables françaises et IFRS",
+   "Contrôle interne",
+   "Analyse d'états financiers",
+   "Tableur avancé",
+   "Rédaction de rapports"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École de commerce privée",
+    "duree": 3,
+    "frais": 14000
+   }
+  }
+ },
+ {
+  "id": "controleur-de-gestion",
+  "titre": "Contrôleur de gestion",
+  "categorie": "Finance et gestion",
+  "code_rome": "M1204",
+  "reference": [
+   "Master LMD",
+   "CONTROLE DE GESTION ET AUDIT ORGANISATIONNEL"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "L5X90"
+  ],
+  "libelles": [
+   "CONTROLE DE GESTION ET AUDIT ORGANISATIONNEL",
+   "METIERS DE LA GESTION ET DE LA COMPTABILITE : CONTROLE DE GESTION",
+   "DIPLOME DE PARIS-DAUPHINE, MENTION CONTROLE, AUDIT, REPORTING FINANCIER"
+  ],
+  "privees": "commerce",
+  "competences": [
+   "Construction budgétaire",
+   "Tableaux de bord",
+   "Analyse d'écarts",
+   "ERP et tableur avancé",
+   "Dialogue avec les opérationnels"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École de commerce privée",
+    "duree": 3,
+    "frais": 13000
+   }
+  }
+ },
+ {
+  "id": "conseiller-bancaire",
+  "titre": "Conseiller bancaire",
+  "categorie": "Finance et gestion",
+  "code_rome": "C1206",
+  "reference": [
+   "Licence professionnelle",
+   "ASSURANCE, BANQUE, FINANCE : CHARGE DE CLIENTELE"
+  ],
+  "csp": "intermediaires",
+  "bmo": [
+   "QCX01",
+   "QCX02"
+  ],
+  "libelles": [
+   "ASSURANCE, BANQUE, FINANCE : CHARGE DE CLIENTELE",
+   "MONNAIE, BANQUE, FINANCE, ASSURANCE",
+   "GESTION DE PATRIMOINE",
+   "DIPLOME DE PARIS-DAUPHINE, MENTION GESTION DE PATRIMOINE"
+  ],
+  "competences": [
+   "Produits d'épargne et de crédit",
+   "Analyse de solvabilité",
+   "Entretien client",
+   "Réglementation bancaire",
+   "Vente conseil"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor banque privé",
+    "duree": 1,
+    "frais": 8000
+   }
+  }
+ },
+ {
+  "id": "charge-rh",
+  "titre": "Chargé de ressources humaines",
+  "categorie": "Droit et RH",
+  "code_rome": "M1502",
+  "reference": [
+   "Master LMD",
+   "GESTION DES RESSOURCES HUMAINES"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "L5X92"
+  ],
+  "libelles": [
+   "GESTION DES RESSOURCES HUMAINES",
+   "DROIT SOCIAL",
+   "DIPLOME DE PARIS-DAUPHINE, MENTION MANAGEMENT DES RESSOURCES HUMAINES"
+  ],
+  "competences": [
+   "Recrutement",
+   "Droit du travail",
+   "Administration du personnel",
+   "Plan de formation",
+   "Écoute et médiation"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École RH privée",
+    "duree": 2,
+    "frais": 9500
+   }
+  }
+ },
+ {
+  "id": "juriste",
+  "titre": "Juriste d'entreprise",
+  "categorie": "Droit et RH",
+  "code_rome": "K1903",
+  "reference": [
+   "Master LMD",
+   "DROIT DES AFFAIRES"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "L5X91"
+  ],
+  "libelles": [
+   "DROIT DES AFFAIRES",
+   "DROIT DE L'ENTREPRISE",
+   "DROIT DU NUMERIQUE",
+   "DROIT SOCIAL"
+  ],
+  "competences": [
+   "Rédaction de contrats",
+   "Veille juridique",
+   "Droit des sociétés",
+   "Gestion de contentieux",
+   "Anglais juridique"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "Master de droit privé",
+    "duree": 2,
+    "frais": 9000
+   }
+  }
+ },
+ {
+  "id": "ingenieur-genie-civil",
+  "titre": "Ingénieur génie civil",
+  "categorie": "Construction",
+  "code_rome": "F1106",
+  "reference": [
+   "Master LMD",
+   "GENIE CIVIL"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "B7X91",
+   "B7X92"
+  ],
+  "libelles": [
+   "GENIE CIVIL"
+  ],
+  "specialites": [
+   "GENIE CIVIL",
+   "BATIMENT",
+   "BATIMENT ET TRAVAUX PUBLICS",
+   "TRAVAUX PUBLICS"
+  ],
+  "competences": [
+   "Calcul de structures",
+   "Maquette numérique BIM",
+   "Réglementation de la construction",
+   "Étude de prix",
+   "Suivi de chantier"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École d'ingénieurs privée",
+    "duree": 3,
+    "frais": 9500
+   }
+  }
+ },
+ {
+  "id": "conducteur-de-travaux",
+  "titre": "Conducteur de travaux",
+  "categorie": "Construction",
+  "code_rome": "F1201",
+  "reference": [
+   "Licence professionnelle",
+   "METIERS DU BTP : GENIE CIVIL ET CONSTRUCTION"
+  ],
+  "csp": "intermediaires",
+  "bmo": [
+   "B6X74"
+  ],
+  "libelles": [
+   "METIERS DU BTP : GENIE CIVIL ET CONSTRUCTION",
+   "METIERS DU BTP : BATIMENT ET CONSTRUCTION",
+   "METIERS DU BTP : TRAVAUX PUBLICS"
+  ],
+  "competences": [
+   "Planification de chantier",
+   "Lecture de plans",
+   "Gestion de budget",
+   "Sécurité sur chantier",
+   "Management de sous-traitants"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor BTP privé",
+    "duree": 1,
+    "frais": 8000
+   }
+  }
+ },
+ {
+  "id": "architecte",
+  "titre": "Architecte",
+  "categorie": "Construction",
+  "code_rome": "F1101",
+  "reference": [
+   "Diplôme visé niveau bac + 5 grade master",
+   "DIPLOME D'ETAT D'ARCHITECTE (DEA)"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "B7X90"
+  ],
+  "libelles": [
+   "DIPLOME D'ETAT D'ARCHITECTE (DEA)"
+  ],
+  "competences": [
+   "Conception de projet",
+   "Dessin et modélisation 3D",
+   "Réglementation urbaine",
+   "Thermique du bâtiment",
+   "Dialogue avec la maîtrise d'ouvrage"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "École nationale d'architecture",
+    "duree": 2,
+    "frais": 512
+   },
+   "alternance": {
+    "intitule": "Cycle master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École d'architecture privée",
+    "duree": 2,
+    "frais": 11000
+   }
+  }
+ },
+ {
+  "id": "ingenieur-mecanique",
+  "titre": "Ingénieur mécanique",
+  "categorie": "Industrie",
+  "code_rome": "H1206",
+  "reference": [
+   "Master LMD",
+   "MECANIQUE"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "N1X90"
+  ],
+  "libelles": [
+   "MECANIQUE",
+   "GENIE MECANIQUE"
+  ],
+  "specialites": [
+   "MECANIQUE",
+   "GENIE MECANIQUE",
+   "MECATRONIQUE"
+  ],
+  "competences": [
+   "CAO (CATIA, SolidWorks)",
+   "Calcul par éléments finis",
+   "Matériaux",
+   "Cotation et tolérancement",
+   "Gestion de projet"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École d'ingénieurs privée",
+    "duree": 3,
+    "frais": 9500
+   }
+  }
+ },
+ {
+  "id": "automaticien",
+  "titre": "Automaticien",
+  "categorie": "Industrie",
+  "code_rome": "H1208",
+  "reference": [
+   "Licence professionnelle",
+   "SYSTEMES AUTOMATISES, RESEAUX ET INFORMATIQUE INDUSTRIELLE"
+  ],
+  "csp": "intermediaires",
+  "bmo": [
+   "G1X77",
+   "C2X70"
+  ],
+  "libelles": [
+   "SYSTEMES AUTOMATISES, RESEAUX ET INFORMATIQUE INDUSTRIELLE",
+   "ELECTRONIQUE, ENERGIE ELECTRIQUE, AUTOMATIQUE",
+   "AUTOMATIQUE, ROBOTIQUE",
+   "METIERS DE L'ELECTRICITE ET DE L'ENERGIE"
+  ],
+  "specialites": [
+   "GENIE ELECTRIQUE",
+   "AUTOMATIQUE ET INFORMATIQUE"
+  ],
+  "competences": [
+   "Programmation d'automates",
+   "Schémas électriques",
+   "Supervision industrielle",
+   "Réseaux industriels",
+   "Mise en service"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor industriel privé",
+    "duree": 1,
+    "frais": 7500
+   }
+  }
+ },
+ {
+  "id": "technicien-maintenance",
+  "titre": "Technicien de maintenance industrielle",
+  "categorie": "Industrie",
+  "code_rome": "I1304",
+  "reference": [
+   "Licence professionnelle",
+   "MAINTENANCE DES SYSTEMES INDUSTRIELS, DE PRODUCTION ET D'ENERGIE"
+  ],
+  "csp": "intermediaires",
+  "bmo": [
+   "G1X72"
+  ],
+  "libelles": [
+   "MAINTENANCE DES SYSTEMES INDUSTRIELS, DE PRODUCTION ET D'ENERGIE",
+   "MAINTENANCE ET TECHNOLOGIE : SYSTEMES PLURITECHNIQUES"
+  ],
+  "competences": [
+   "Diagnostic de panne",
+   "Électrotechnique",
+   "Hydraulique et pneumatique",
+   "Maintenance préventive",
+   "Habilitations électriques"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor maintenance privé",
+    "duree": 1,
+    "frais": 7000
+   }
+  }
+ },
+ {
+  "id": "charge-qhse",
+  "titre": "Chargé QHSE",
+  "categorie": "Industrie",
+  "code_rome": "H1303",
+  "reference": [
+   "Licence professionnelle",
+   "QUALITE, HYGIENE, SECURITE, SANTE, ENVIRONNEMENT"
+  ],
+  "csp": "intermediaires",
+  "bmo": [
+   "G1X70",
+   "H1X91"
+  ],
+  "libelles": [
+   "QUALITE, HYGIENE, SECURITE, SANTE, ENVIRONNEMENT",
+   "QUALITE, HYGIENE, SECURITE",
+   "RISQUES ET ENVIRONNEMENT"
+  ],
+  "competences": [
+   "Évaluation des risques",
+   "Normes ISO 9001, 14001, 45001",
+   "Audit interne",
+   "Analyse d'accidents",
+   "Animation de formations sécurité"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor QHSE privé",
+    "duree": 1,
+    "frais": 7500
+   }
+  }
+ },
+ {
+  "id": "responsable-logistique",
+  "titre": "Responsable logistique",
+  "categorie": "Industrie",
+  "code_rome": "N1301",
+  "reference": [
+   "Licence professionnelle",
+   "LOGISTIQUE ET PILOTAGE DES FLUX"
+  ],
+  "csp": "intermediaires",
+  "bmo": [
+   "J6X92",
+   "J1X80"
+  ],
+  "libelles": [
+   "LOGISTIQUE ET PILOTAGE DES FLUX",
+   "MANAGEMENT DES PROCESSUS LOGISTIQUES",
+   "GESTION DE PRODUCTION, LOGISTIQUE, ACHATS"
+  ],
+  "competences": [
+   "Gestion de stocks",
+   "Logiciel d'entrepôt (WMS)",
+   "Organisation du transport",
+   "Amélioration continue",
+   "Encadrement d'équipe"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor logistique privé",
+    "duree": 1,
+    "frais": 7500
+   }
+  }
+ },
+ {
+  "id": "infirmiere",
+  "titre": "Infirmière, infirmier",
+  "categorie": "Santé et social",
+  "code_rome": "J1506",
+  "reference": null,
+  "csp": "intermediaires",
+  "bmo": [
+   "V1X80"
+  ],
+  "salaire_national": true,
+  "estimation": {
+   "debut": 2100
+  },
+  "libelles": [],
+  "note": "Le diplôme d'État d'infirmier n'est pas suivi par InserSup. Les montants affichés sont des estimations, primes comprises, pour l'hôpital public.",
+  "competences": [
+   "Soins techniques",
+   "Calcul de doses",
+   "Transmissions écrites",
+   "Relation au patient",
+   "Gestion des urgences"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "IFSI public",
+    "duree": 3,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "IFSI en apprentissage",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 900
+   },
+   "prive": {
+    "intitule": "IFSI privé",
+    "duree": 3,
+    "frais": 4500
+   }
+  }
+ },
+ {
+  "id": "psychologue",
+  "titre": "Psychologue",
+  "categorie": "Santé et social",
+  "code_rome": "K1104",
+  "reference": [
+   "Master LMD",
+   "PSYCHOLOGIE"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "V3X90"
+  ],
+  "libelles": [
+   "PSYCHOLOGIE",
+   "PSYCHOLOGIE CLINIQUE, PSYCHOPATHOLOGIE ET PSYCHOLOGIE DE LA SANTE",
+   "PSYCHOLOGIE:PSYCHOPATHOLOGIE CLINIQUE PSYCHANALYTIQUE",
+   "PSYCHOLOGIE SOCIALE, DU TRAVAIL ET DES ORGANISATIONS"
+  ],
+  "competences": [
+   "Entretien clinique",
+   "Tests psychométriques",
+   "Rédaction de bilans",
+   "Déontologie",
+   "Travail en équipe pluridisciplinaire"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École de psychologues privée",
+    "duree": 2,
+    "frais": 7500
+   }
+  }
+ },
+ {
+  "id": "professeur-des-ecoles",
+  "titre": "Professeur des écoles",
+  "categorie": "Santé et social",
+  "code_rome": "K2106",
+  "reference": [
+   "Master MEEF",
+   "METIERS DE L'ENSEIGNEMENT, DE L'EDUCATION ET DE LA FORMATION (MEEF), 1er DEGRE"
+  ],
+  "csp": "cadres",
+  "bmo": [
+   "W0X80"
+  ],
+  "salaire_national": true,
+  "libelles": [
+   "METIERS DE L'ENSEIGNEMENT, DE L'EDUCATION ET DE LA FORMATION (MEEF), 1er DEGRE"
+  ],
+  "competences": [
+   "Didactique du français et des maths",
+   "Gestion de classe",
+   "Différenciation pédagogique",
+   "Relation avec les familles",
+   "Préparation du concours"
+  ],
+  "parcours": {
+   "public": {
+    "intitule": "Master MEEF à l'INSPE",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master MEEF en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 900
+   },
+   "prive": {
+    "intitule": "Préparation privée",
+    "duree": 2,
+    "frais": 5000
+   }
+  }
+ }
+]

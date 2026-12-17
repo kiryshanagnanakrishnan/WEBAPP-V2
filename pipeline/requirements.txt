@@ -1,0 +1,2 @@
+# Lecture du classeur Excel de France Travail. Tout le reste vient de la bibliothèque standard.
+openpyxl==3.1.5

@@ -1,0 +1,7 @@
+# Céreq, enquête Génération 2017 : revenu mensuel médian des mêmes sortants, 3 ans puis 6 ans après leurs études.
+# Relevé le 14/12/2026 sur https://cereq-data-visualisation.shinyapps.io/diplomes_6ans/
+diplome;mois_3ans;revenu_3ans;mois_6ans;revenu_6ans
+Licences professionnelles;2020-10;1740;2023-10;2100
+Diplômes Bac+3 et Bac+4;2020-10;1560;2023-10;1910
+Masters;2020-10;2080;2023-10;2500
+Diplômes d'Écoles;2020-10;2520;2023-10;3040

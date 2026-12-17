@@ -1,0 +1,61 @@
+{
+ "_note": "Relie les établissements d'InserSup aux fiches de l'Onisep. « programmes » et « ingenieurs » : un morceau de l'intitulé Onisep. « campus » : les codes des facultés d'un même institut. Sans ligne ici, on cherche avec le code de l'établissement. « complements » : frais absents du fichier Onisep, relevés à la main sur la page citée.",
+ "programmes": {
+  "Audencia Business School": "grande école d'Audencia",
+  "Brest Business School": "grande école de BBS",
+  "Burgundy School of Business": "grande école de BSB",
+  "Clermont school of business": "grande école de Clermont School of Business",
+  "EDC Paris Business School": "grande école de l'EDC Paris",
+  "EM Lyon Business School": "grande école de l'emlyon",
+  "EM Normandie Business School": "grande école de l'EM Normandie",
+  "ESCP Business School": "grande école de l'ESCP",
+  "European Business School Paris": "grande école de l'EBS",
+  "Excelia Group": "grande école d'Excelia",
+  "GEM Alpine Business School": "(PGE) de GEM",
+  "ICN Business School": "grande école d'ICN",
+  "IPAG Business School": "grande école de l'IPAG",
+  "Institut Supérieur de Gestion de Paris": "grande école de l'ISG Paris",
+  "Institut catholique de Lyon": "(PGE) de l'ESDES",
+  "Institut d'économie scientifique et de gestion": "grande école de l'IESEG",
+  "Institut des études économiques et commerciales de Paris": "grande école de l'INSEEC",
+  "Institut supérieur des sciences, techniques et économie commerciale de Paris": "grande école de l'ISTEC",
+  "Institut supérieur du commerce de Paris": "grande école de l'ISC",
+  "KEDGE Business School": "grande école de Kedge",
+  "MBS": "grande école de MBS",
+  "Neoma Business School": "grande école de NEOMA",
+  "Paris School of Business": "grande école de PSB",
+  "Pôle universitaire Léonard-de-Vinci": "grande école de l'EMLV",
+  "Rennes School of Business": "grande école de Rennes School of Business",
+  "Skema Business School": "grande école de SKEMA",
+  "TBS Education": "grande école de TBS Education",
+  "Y SCHOOLS": "grande école de SCBS",
+  "École des hautes études commerciales de Paris": "grande école d'HEC Paris",
+  "École des hautes études commerciales du nord": "grande école de l'EDHEC",
+  "École supérieure des sciences commerciales d'Angers": "grande école de l'ESSCA",
+  "École supérieure des sciences économiques et commerciales": "grande école de l'ESSEC",
+  "École supérieure du commerce extérieur": "grande école de l'ESCE",
+  "éklore-ed School of Management": "diplôme supérieur en management",
+  "Université de Strasbourg": "grande école de l'EM Strasbourg",
+  "Ecole supérieure de commerce d'Amiens Picardie": "grande école de l'ESC Amiens"
+ },
+ "ingenieurs": {
+  "CESI": "ingénieur du CESI",
+  "ESIEE Paris": "ingénieur de l'ESIEE Paris",
+  "École spéciale des travaux publics, du bâtiment et de l'industrie": "ingénieur de l'ESTP",
+  "École supérieure angevine en informatique et productique": "ingénieur de l'École supérieure Angevine",
+  "École supérieure de chimie physique électronique de Lyon": "chimie physique électronique de Lyon",
+  "Arts et Métiers Sciences et Technologies": "École nationale supérieure d'arts et métiers",
+  "Institut Mines-Télécom": "Mines-Télécom"
+ },
+ "campus": {
+  "Institut catholique de Lille": ["0592806E", "0592808G", "0593199G", "0593208S", "0596162C", "0597250K", "0597271H"],
+  "Institut catholique de Lyon": ["0691502H", "0691506M", "0691510S", "0741787R"],
+  "Institut catholique de Toulouse": ["0311114T", "0312763K", "0333632U", "0312718L"],
+  "Facultés libres de l'Ouest": ["0492433D", "0221844K", "0292335F", "0442777E", "0530959E", "0561687E", "0791199Z"]
+ },
+ "complements": [
+  {"etablissement": "IDRAC Business School", "type": "Diplôme visé niveau bac + 5 grade master", "annees": [9500, 9500, 9500], "rentree": 2026, "source": "site de l'école", "page": "https://www.ecoles-idrac.com/ecole/financer-ses-etudes"},
+  {"etablissement": "Institut international de commerce et de distribution de Paris", "type": "Diplôme visé niveau bac + 5 grade master", "annees": [12000, 12000], "rentree": 2026, "source": "Onisep", "page": "https://www.onisep.fr/ressources/univers-postbac/postbac/ile-de-france/paris/institut-international-du-commerce-et-du-developpement-groupe-igs/diplome-du-programme-grande-ecole-de-l-icd"},
+  {"etablissement": "Université Paris Dauphine - PSL", "type": "Diplôme visé niveau bac + 5 grade master", "bas": 258, "haut": 11100, "duree": 2, "rentree": 2026, "source": "site de l'université", "page": "https://dauphine.psl.eu/formations/scolarite/droits-et-tarifs"}
+ ]
+}

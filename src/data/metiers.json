@@ -1,0 +1,1279 @@
+[
+ {
+  "id": "developpeur-full-stack",
+  "titre": "Développeur full-stack",
+  "categorie": "Numérique",
+  "code_rome": "M1805",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2540,
+  "salaire_q1": 2290,
+  "salaire_q3": 2830,
+  "taux_emploi": 74.29,
+  "source_salaire": "insersup",
+  "diplome_reference": "INFORMATIQUE",
+  "diplome_lisible": "Informatique",
+  "type_reference": "Master LMD",
+  "tension_marche": 5,
+  "mots_cles_insersup": {
+   "libelles": [
+    "INFORMATIQUE",
+    "METHODES INFORMATIQUES APPLIQUEES A LA GESTION DES ENTREPRISES-MIAGE",
+    "METIERS DE L'INFORMATIQUE : APPLICATIONS WEB",
+    "METIERS DE L'INFORMATIQUE : CONCEPTION, DEVELOPPEMENT ET TEST DE LOGICIELS",
+    "DIPLOME DE PARIS-DAUPHINE, MENTION SYSTEMES D'INFORMATION, RESEAUX ET NUMERIQUE"
+   ],
+   "specialites_ingenieur": [
+    "INFORMATIQUE"
+   ],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "JavaScript et TypeScript",
+   "Framework front (React, Vue)",
+   "API et bases de données SQL",
+   "Git et revue de code",
+   "Tests et déploiement continu"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École d'informatique privée",
+    "duree": 2,
+    "frais": 7200,
+    "ecoles": 3
+   }
+  }
+ },
+ {
+  "id": "data-analyst",
+  "titre": "Data analyst",
+  "categorie": "Numérique",
+  "code_rome": "M1403",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2800,
+  "salaire_q1": 2530,
+  "salaire_q3": 3100,
+  "taux_emploi": 77.52,
+  "source_salaire": "insersup",
+  "diplome_reference": "MATHEMATIQUES APPLIQUEES, STATISTIQUE",
+  "diplome_lisible": "Mathématiques appliquées, statistique",
+  "type_reference": "Master LMD",
+  "tension_marche": 5,
+  "mots_cles_insersup": {
+   "libelles": [
+    "MATHEMATIQUES APPLIQUEES, STATISTIQUE",
+    "ECONOMETRIE, STATISTIQUES",
+    "MATHEMATIQUES ET INFORMATIQUE APPLIQUEES AUX SCIENCES HUMAINES ET SOCIALES -MIASHS"
+   ],
+   "specialites_ingenieur": [
+    "MATHEMATIQUES APPLIQUEES"
+   ],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "SQL avancé",
+   "Python ou R",
+   "Statistiques appliquées",
+   "Visualisation (Power BI, Tableau)",
+   "Présenter un résultat à un métier"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École data privée",
+    "duree": 2,
+    "frais": 10500
+   }
+  }
+ },
+ {
+  "id": "technicien-cybersecurite",
+  "titre": "Technicien cybersécurité",
+  "categorie": "Numérique",
+  "code_rome": "M1810",
+  "csp": "intermediaires",
+  "note": "InserSup ne publie presque rien sous l'intitulé cybersécurité. Le classement couvre les diplômes réseaux et sécurité des systèmes.",
+  "salaire_debutant_net_fallback": 1920,
+  "salaire_q1": 1730,
+  "salaire_q3": 2170,
+  "taux_emploi": 79.22,
+  "source_salaire": "insersup",
+  "diplome_reference": "METIERS DE L'INFORMATIQUE : ADMINISTRATION ET SECURITE DES SYSTEMES ET DES RESEAUX",
+  "diplome_lisible": "Métiers de l'informatique : administration et sécurité des systèmes et des réseaux",
+  "type_reference": "Licence professionnelle",
+  "tension_marche": 4,
+  "mots_cles_insersup": {
+   "libelles": [
+    "METIERS DE L'INFORMATIQUE : ADMINISTRATION ET SECURITE DES SYSTEMES ET DES RESEAUX",
+    "METIERS DES RESEAUX INFORMATIQUES ET TELECOMMUNICATIONS",
+    "RESEAUX ET TELECOMMUNICATION"
+   ],
+   "specialites_ingenieur": [
+    "SECURITE INFORMATIQUE",
+    "INFORMATIQUE ET RESEAUX",
+    "INFORMATIQUE ET CYBERSECURITE"
+   ],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Administration Linux et Windows",
+   "Réseaux TCP/IP",
+   "Supervision et analyse de journaux",
+   "Gestion des vulnérabilités",
+   "Scripts Python ou Bash"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor cybersécurité privé",
+    "duree": 1,
+    "frais": 8500
+   }
+  }
+ },
+ {
+  "id": "webmarketeur",
+  "titre": "Webmarketeur",
+  "categorie": "Marketing et communication",
+  "code_rome": "E1101",
+  "csp": "intermediaires",
+  "salaire_debutant_net_fallback": 1690,
+  "salaire_q1": 1540,
+  "salaire_q3": 1890,
+  "taux_emploi": 62.67,
+  "source_salaire": "insersup",
+  "diplome_reference": "E-COMMERCE ET MARKETING NUMERIQUE",
+  "diplome_lisible": "E-commerce et marketing numérique",
+  "type_reference": "Licence professionnelle",
+  "tension_marche": 2,
+  "mots_cles_insersup": {
+   "libelles": [
+    "E-COMMERCE ET MARKETING NUMERIQUE",
+    "METIERS DU NUMERIQUE : CONCEPTION, REDACTION ET REALISATION WEB",
+    "CREATION NUMERIQUE"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Référencement naturel",
+   "Campagnes payantes",
+   "Mesure d'audience",
+   "Rédaction web",
+   "Emailing et automatisation"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor digital privé",
+    "duree": 1,
+    "frais": 8000
+   }
+  }
+ },
+ {
+  "id": "chef-produit-marketing",
+  "titre": "Chef de produit marketing",
+  "categorie": "Marketing et communication",
+  "code_rome": "M1703",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2210,
+  "salaire_q1": 1910,
+  "salaire_q3": 2560,
+  "taux_emploi": 70.86,
+  "source_salaire": "insersup",
+  "diplome_reference": "MARKETING, VENTE",
+  "diplome_lisible": "Marketing, vente",
+  "type_reference": "Master LMD",
+  "tension_marche": 2,
+  "mots_cles_insersup": {
+   "libelles": [
+    "MARKETING, VENTE",
+    "DIPLOME DE PARIS-DAUPHINE, MENTION MARKETING ET STRATEGIE"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": true
+  },
+  "competences_cles": [
+   "Étude de marché",
+   "Positionnement et prix",
+   "Pilotage d'un lancement",
+   "Analyse des ventes",
+   "Coordination d'équipes"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École de commerce privée",
+    "duree": 3,
+    "frais": 14100,
+    "ecoles": 36
+   }
+  }
+ },
+ {
+  "id": "charge-communication",
+  "titre": "Chargé de communication",
+  "categorie": "Marketing et communication",
+  "code_rome": "E1103",
+  "csp": "intermediaires",
+  "salaire_debutant_net_fallback": 2010,
+  "salaire_q1": 1700,
+  "salaire_q3": 2400,
+  "taux_emploi": 67.11,
+  "source_salaire": "insersup",
+  "diplome_reference": "INFORMATION, COMMUNICATION",
+  "diplome_lisible": "Information, communication",
+  "type_reference": "Master LMD",
+  "tension_marche": 3,
+  "mots_cles_insersup": {
+   "libelles": [
+    "INFORMATION, COMMUNICATION",
+    "COMMUNICATION DES ORGANISATIONS",
+    "METIERS DE LA COMMUNICATION : CHARGE DE COMMUNICATION"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Écriture multi-supports",
+   "Relations presse",
+   "Création graphique de base",
+   "Organisation d'événements",
+   "Réseaux sociaux"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École de communication privée",
+    "duree": 2,
+    "frais": 9000
+   }
+  }
+ },
+ {
+  "id": "commercial-b2b",
+  "titre": "Commercial B2B",
+  "categorie": "Commerce",
+  "code_rome": "D1402",
+  "csp": "intermediaires",
+  "salaire_debutant_net_fallback": 1940,
+  "salaire_q1": 1740,
+  "salaire_q3": 2230,
+  "taux_emploi": 76.53,
+  "source_salaire": "insersup",
+  "diplome_reference": "TECHNICO-COMMERCIAL",
+  "diplome_lisible": "Technico-commercial",
+  "type_reference": "Licence professionnelle",
+  "tension_marche": 3,
+  "mots_cles_insersup": {
+   "libelles": [
+    "TECHNICO-COMMERCIAL",
+    "COMMERCIALISATION DE PRODUITS ET SERVICES",
+    "MANAGEMENT DES ACTIVITES COMMERCIALES",
+    "MANAGEMENT ET COMMERCE INTERNATIONAL"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Prospection",
+   "Négociation",
+   "Outil CRM",
+   "Réponse aux appels d'offres",
+   "Suivi de portefeuille"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor commerce privé",
+    "duree": 1,
+    "frais": 8500
+   }
+  }
+ },
+ {
+  "id": "acheteur",
+  "titre": "Acheteur",
+  "categorie": "Commerce",
+  "code_rome": "M1101",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2470,
+  "salaire_q1": 2210,
+  "salaire_q3": 2800,
+  "taux_emploi": 75.82,
+  "source_salaire": "insersup",
+  "diplome_reference": "GESTION DE PRODUCTION, LOGISTIQUE, ACHATS",
+  "diplome_lisible": "Gestion de production, logistique, achats",
+  "type_reference": "Master LMD",
+  "tension_marche": 2,
+  "mots_cles_insersup": {
+   "libelles": [
+    "GESTION DE PRODUCTION, LOGISTIQUE, ACHATS"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Analyse de coûts",
+   "Négociation fournisseurs",
+   "Droit des contrats",
+   "Gestion des risques d'approvisionnement",
+   "Anglais professionnel"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École de commerce privée",
+    "duree": 3,
+    "frais": 13000
+   }
+  }
+ },
+ {
+  "id": "comptable",
+  "titre": "Comptable",
+  "categorie": "Finance et gestion",
+  "code_rome": "M1203",
+  "csp": "intermediaires",
+  "salaire_debutant_net_fallback": 1800,
+  "salaire_q1": 1640,
+  "salaire_q3": 2010,
+  "taux_emploi": 87.67,
+  "source_salaire": "insersup",
+  "diplome_reference": "METIERS DE LA GESTION ET DE LA COMPTABILITE : COMPTABILITE ET PAIE",
+  "diplome_lisible": "Métiers de la gestion et de la comptabilité : comptabilité et paie",
+  "type_reference": "Licence professionnelle",
+  "tension_marche": 4,
+  "mots_cles_insersup": {
+   "libelles": [
+    "METIERS DE LA GESTION ET DE LA COMPTABILITE : COMPTABILITE ET PAIE",
+    "METIERS DE LA GESTION ET DE LA COMPTABILITE : RESPONSABLE DE PORTEFEUILLE CLIENTS EN CABINET D'EXPERTISE",
+    "DIPLOME DE COMPTABILITE ET DE GESTION",
+    "COMPTABILITE-CONTROLE-AUDIT",
+    "DIPLOME DE PARIS-DAUPHINE, MENTION CONTROLE, AUDIT, REPORTING FINANCIER"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Comptabilité générale",
+   "Déclarations fiscales",
+   "Paie",
+   "Tableur avancé",
+   "Logiciel comptable"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor comptabilité privé",
+    "duree": 1,
+    "frais": 7000
+   }
+  }
+ },
+ {
+  "id": "auditeur-financier",
+  "titre": "Auditeur financier",
+  "categorie": "Finance et gestion",
+  "code_rome": "M1202",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2270,
+  "salaire_q1": 2020,
+  "salaire_q3": 2580,
+  "taux_emploi": 82.15,
+  "source_salaire": "insersup",
+  "diplome_reference": "COMPTABILITE-CONTROLE-AUDIT",
+  "diplome_lisible": "Comptabilité-contrôle-audit",
+  "type_reference": "Master LMD",
+  "tension_marche": 2,
+  "mots_cles_insersup": {
+   "libelles": [
+    "COMPTABILITE-CONTROLE-AUDIT",
+    "FINANCE",
+    "DIPLOME DE PARIS-DAUPHINE, MENTION FINANCE",
+    "DIPLOME DE PARIS-DAUPHINE, MENTION ECONOMIE ET FINANCE",
+    "DIPLOME DE PARIS-DAUPHINE, MENTION CONTROLE, AUDIT, REPORTING FINANCIER"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": true
+  },
+  "competences_cles": [
+   "Normes comptables françaises et IFRS",
+   "Contrôle interne",
+   "Analyse d'états financiers",
+   "Tableur avancé",
+   "Rédaction de rapports"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École de commerce privée",
+    "duree": 3,
+    "frais": 14000,
+    "ecoles": 37
+   }
+  }
+ },
+ {
+  "id": "controleur-de-gestion",
+  "titre": "Contrôleur de gestion",
+  "categorie": "Finance et gestion",
+  "code_rome": "M1204",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2480,
+  "salaire_q1": 2240,
+  "salaire_q3": 2720,
+  "taux_emploi": 77.08,
+  "source_salaire": "insersup",
+  "diplome_reference": "CONTROLE DE GESTION ET AUDIT ORGANISATIONNEL",
+  "diplome_lisible": "Contrôle de gestion et audit organisationnel",
+  "type_reference": "Master LMD",
+  "tension_marche": 2,
+  "mots_cles_insersup": {
+   "libelles": [
+    "CONTROLE DE GESTION ET AUDIT ORGANISATIONNEL",
+    "METIERS DE LA GESTION ET DE LA COMPTABILITE : CONTROLE DE GESTION",
+    "DIPLOME DE PARIS-DAUPHINE, MENTION CONTROLE, AUDIT, REPORTING FINANCIER"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": true
+  },
+  "competences_cles": [
+   "Construction budgétaire",
+   "Tableaux de bord",
+   "Analyse d'écarts",
+   "ERP et tableur avancé",
+   "Dialogue avec les opérationnels"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École de commerce privée",
+    "duree": 3,
+    "frais": 14100,
+    "ecoles": 36
+   }
+  }
+ },
+ {
+  "id": "conseiller-bancaire",
+  "titre": "Conseiller bancaire",
+  "categorie": "Finance et gestion",
+  "code_rome": "C1206",
+  "csp": "intermediaires",
+  "salaire_debutant_net_fallback": 2060,
+  "salaire_q1": 1850,
+  "salaire_q3": 2280,
+  "taux_emploi": 79.21,
+  "source_salaire": "insersup",
+  "diplome_reference": "ASSURANCE, BANQUE, FINANCE : CHARGE DE CLIENTELE",
+  "diplome_lisible": "Assurance, banque, finance : chargé de clientèle",
+  "type_reference": "Licence professionnelle",
+  "tension_marche": 2,
+  "mots_cles_insersup": {
+   "libelles": [
+    "ASSURANCE, BANQUE, FINANCE : CHARGE DE CLIENTELE",
+    "MONNAIE, BANQUE, FINANCE, ASSURANCE",
+    "GESTION DE PATRIMOINE",
+    "DIPLOME DE PARIS-DAUPHINE, MENTION GESTION DE PATRIMOINE"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Produits d'épargne et de crédit",
+   "Analyse de solvabilité",
+   "Entretien client",
+   "Réglementation bancaire",
+   "Vente conseil"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor banque privé",
+    "duree": 1,
+    "frais": 8000
+   }
+  }
+ },
+ {
+  "id": "charge-rh",
+  "titre": "Chargé de ressources humaines",
+  "categorie": "Droit et RH",
+  "code_rome": "M1502",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2290,
+  "salaire_q1": 1990,
+  "salaire_q3": 2670,
+  "taux_emploi": 77.45,
+  "source_salaire": "insersup",
+  "diplome_reference": "GESTION DES RESSOURCES HUMAINES",
+  "diplome_lisible": "Gestion des ressources humaines",
+  "type_reference": "Master LMD",
+  "tension_marche": 3,
+  "mots_cles_insersup": {
+   "libelles": [
+    "GESTION DES RESSOURCES HUMAINES",
+    "DROIT SOCIAL",
+    "DIPLOME DE PARIS-DAUPHINE, MENTION MANAGEMENT DES RESSOURCES HUMAINES"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Recrutement",
+   "Droit du travail",
+   "Administration du personnel",
+   "Plan de formation",
+   "Écoute et médiation"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École RH privée",
+    "duree": 2,
+    "frais": 9500
+   }
+  }
+ },
+ {
+  "id": "juriste",
+  "titre": "Juriste d'entreprise",
+  "categorie": "Droit et RH",
+  "code_rome": "K1903",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2220,
+  "salaire_q1": 1840,
+  "salaire_q3": 2630,
+  "taux_emploi": 63.89,
+  "source_salaire": "insersup",
+  "diplome_reference": "DROIT DES AFFAIRES",
+  "diplome_lisible": "Droit des affaires",
+  "type_reference": "Master LMD",
+  "tension_marche": 3,
+  "mots_cles_insersup": {
+   "libelles": [
+    "DROIT DES AFFAIRES",
+    "DROIT DE L'ENTREPRISE",
+    "DROIT DU NUMERIQUE",
+    "DROIT SOCIAL"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Rédaction de contrats",
+   "Veille juridique",
+   "Droit des sociétés",
+   "Gestion de contentieux",
+   "Anglais juridique"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "Master de droit privé",
+    "duree": 2,
+    "frais": 9000
+   }
+  }
+ },
+ {
+  "id": "ingenieur-genie-civil",
+  "titre": "Ingénieur génie civil",
+  "categorie": "Construction",
+  "code_rome": "F1106",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2390,
+  "salaire_q1": 2180,
+  "salaire_q3": 2640,
+  "taux_emploi": 73.9,
+  "source_salaire": "insersup",
+  "diplome_reference": "GENIE CIVIL",
+  "diplome_lisible": "Génie civil",
+  "type_reference": "Master LMD",
+  "tension_marche": 5,
+  "mots_cles_insersup": {
+   "libelles": [
+    "GENIE CIVIL"
+   ],
+   "specialites_ingenieur": [
+    "GENIE CIVIL",
+    "BATIMENT",
+    "BATIMENT ET TRAVAUX PUBLICS",
+    "TRAVAUX PUBLICS"
+   ],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Calcul de structures",
+   "Maquette numérique BIM",
+   "Réglementation de la construction",
+   "Étude de prix",
+   "Suivi de chantier"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École d'ingénieurs privée",
+    "duree": 3,
+    "frais": 8700,
+    "ecoles": 3
+   }
+  }
+ },
+ {
+  "id": "conducteur-de-travaux",
+  "titre": "Conducteur de travaux",
+  "categorie": "Construction",
+  "code_rome": "F1201",
+  "csp": "intermediaires",
+  "salaire_debutant_net_fallback": 2000,
+  "salaire_q1": 1770,
+  "salaire_q3": 2320,
+  "taux_emploi": 87.85,
+  "source_salaire": "insersup",
+  "diplome_reference": "METIERS DU BTP : GENIE CIVIL ET CONSTRUCTION",
+  "diplome_lisible": "Métiers du BTP : génie civil et construction",
+  "type_reference": "Licence professionnelle",
+  "tension_marche": 5,
+  "mots_cles_insersup": {
+   "libelles": [
+    "METIERS DU BTP : GENIE CIVIL ET CONSTRUCTION",
+    "METIERS DU BTP : BATIMENT ET CONSTRUCTION",
+    "METIERS DU BTP : TRAVAUX PUBLICS"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Planification de chantier",
+   "Lecture de plans",
+   "Gestion de budget",
+   "Sécurité sur chantier",
+   "Management de sous-traitants"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor BTP privé",
+    "duree": 1,
+    "frais": 8000
+   }
+  }
+ },
+ {
+  "id": "architecte",
+  "titre": "Architecte",
+  "categorie": "Construction",
+  "code_rome": "F1101",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2040,
+  "salaire_q1": 1850,
+  "salaire_q3": 2310,
+  "taux_emploi": 64.07,
+  "source_salaire": "insersup",
+  "diplome_reference": "DIPLOME D'ETAT D'ARCHITECTE (DEA)",
+  "diplome_lisible": "Diplôme d'état d'architecte (DEA)",
+  "type_reference": "Diplôme visé niveau bac + 5 grade master",
+  "tension_marche": 3,
+  "mots_cles_insersup": {
+   "libelles": [
+    "DIPLOME D'ETAT D'ARCHITECTE (DEA)"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Conception de projet",
+   "Dessin et modélisation 3D",
+   "Réglementation urbaine",
+   "Thermique du bâtiment",
+   "Dialogue avec la maîtrise d'ouvrage"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "École nationale d'architecture",
+    "duree": 2,
+    "frais": 512
+   },
+   "alternance": {
+    "intitule": "Cycle master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École d'architecture privée",
+    "duree": 2,
+    "frais": 11000
+   }
+  }
+ },
+ {
+  "id": "ingenieur-mecanique",
+  "titre": "Ingénieur mécanique",
+  "categorie": "Industrie",
+  "code_rome": "H1206",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2420,
+  "salaire_q1": 2260,
+  "salaire_q3": 2700,
+  "taux_emploi": 75.98,
+  "source_salaire": "insersup",
+  "diplome_reference": "MECANIQUE",
+  "diplome_lisible": "Mécanique",
+  "type_reference": "Master LMD",
+  "tension_marche": 4,
+  "mots_cles_insersup": {
+   "libelles": [
+    "MECANIQUE",
+    "GENIE MECANIQUE"
+   ],
+   "specialites_ingenieur": [
+    "MECANIQUE",
+    "GENIE MECANIQUE",
+    "MECATRONIQUE"
+   ],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "CAO (CATIA, SolidWorks)",
+   "Calcul par éléments finis",
+   "Matériaux",
+   "Cotation et tolérancement",
+   "Gestion de projet"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "L3 puis master à l'université",
+    "duree": 3,
+    "frais": 230
+   },
+   "alternance": {
+    "intitule": "L3 puis master en alternance",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 700
+   },
+   "prive": {
+    "intitule": "École d'ingénieurs privée",
+    "duree": 3,
+    "frais": 9500
+   }
+  }
+ },
+ {
+  "id": "automaticien",
+  "titre": "Automaticien",
+  "categorie": "Industrie",
+  "code_rome": "H1208",
+  "csp": "intermediaires",
+  "salaire_debutant_net_fallback": 2050,
+  "salaire_q1": 1860,
+  "salaire_q3": 2280,
+  "taux_emploi": 85.41,
+  "source_salaire": "insersup",
+  "diplome_reference": "SYSTEMES AUTOMATISES, RESEAUX ET INFORMATIQUE INDUSTRIELLE",
+  "diplome_lisible": "Systèmes automatisés, réseaux et informatique industrielle",
+  "type_reference": "Licence professionnelle",
+  "tension_marche": 5,
+  "mots_cles_insersup": {
+   "libelles": [
+    "SYSTEMES AUTOMATISES, RESEAUX ET INFORMATIQUE INDUSTRIELLE",
+    "ELECTRONIQUE, ENERGIE ELECTRIQUE, AUTOMATIQUE",
+    "AUTOMATIQUE, ROBOTIQUE",
+    "METIERS DE L'ELECTRICITE ET DE L'ENERGIE"
+   ],
+   "specialites_ingenieur": [
+    "GENIE ELECTRIQUE",
+    "AUTOMATIQUE ET INFORMATIQUE"
+   ],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Programmation d'automates",
+   "Schémas électriques",
+   "Supervision industrielle",
+   "Réseaux industriels",
+   "Mise en service"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor industriel privé",
+    "duree": 1,
+    "frais": 7500
+   }
+  }
+ },
+ {
+  "id": "technicien-maintenance",
+  "titre": "Technicien de maintenance industrielle",
+  "categorie": "Industrie",
+  "code_rome": "I1304",
+  "csp": "intermediaires",
+  "salaire_debutant_net_fallback": 2210,
+  "salaire_q1": 1990,
+  "salaire_q3": 2520,
+  "taux_emploi": 86.1,
+  "source_salaire": "insersup",
+  "diplome_reference": "MAINTENANCE DES SYSTEMES INDUSTRIELS, DE PRODUCTION ET D'ENERGIE",
+  "diplome_lisible": "Maintenance des systèmes industriels, de production et d'énergie",
+  "type_reference": "Licence professionnelle",
+  "tension_marche": 5,
+  "mots_cles_insersup": {
+   "libelles": [
+    "MAINTENANCE DES SYSTEMES INDUSTRIELS, DE PRODUCTION ET D'ENERGIE",
+    "MAINTENANCE ET TECHNOLOGIE : SYSTEMES PLURITECHNIQUES"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Diagnostic de panne",
+   "Électrotechnique",
+   "Hydraulique et pneumatique",
+   "Maintenance préventive",
+   "Habilitations électriques"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor maintenance privé",
+    "duree": 1,
+    "frais": 7000
+   }
+  }
+ },
+ {
+  "id": "charge-qhse",
+  "titre": "Chargé QHSE",
+  "categorie": "Industrie",
+  "code_rome": "H1303",
+  "csp": "intermediaires",
+  "salaire_debutant_net_fallback": 1940,
+  "salaire_q1": 1720,
+  "salaire_q3": 2200,
+  "taux_emploi": 83.65,
+  "source_salaire": "insersup",
+  "diplome_reference": "QUALITE, HYGIENE, SECURITE, SANTE, ENVIRONNEMENT",
+  "diplome_lisible": "Qualité, hygiène, sécurité, santé, environnement",
+  "type_reference": "Licence professionnelle",
+  "tension_marche": 4,
+  "mots_cles_insersup": {
+   "libelles": [
+    "QUALITE, HYGIENE, SECURITE, SANTE, ENVIRONNEMENT",
+    "QUALITE, HYGIENE, SECURITE",
+    "RISQUES ET ENVIRONNEMENT"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Évaluation des risques",
+   "Normes ISO 9001, 14001, 45001",
+   "Audit interne",
+   "Analyse d'accidents",
+   "Animation de formations sécurité"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor QHSE privé",
+    "duree": 1,
+    "frais": 7500
+   }
+  }
+ },
+ {
+  "id": "responsable-logistique",
+  "titre": "Responsable logistique",
+  "categorie": "Industrie",
+  "code_rome": "N1301",
+  "csp": "intermediaires",
+  "salaire_debutant_net_fallback": 1880,
+  "salaire_q1": 1700,
+  "salaire_q3": 2170,
+  "taux_emploi": 77.37,
+  "source_salaire": "insersup",
+  "diplome_reference": "LOGISTIQUE ET PILOTAGE DES FLUX",
+  "diplome_lisible": "Logistique et pilotage des flux",
+  "type_reference": "Licence professionnelle",
+  "tension_marche": 5,
+  "mots_cles_insersup": {
+   "libelles": [
+    "LOGISTIQUE ET PILOTAGE DES FLUX",
+    "MANAGEMENT DES PROCESSUS LOGISTIQUES",
+    "GESTION DE PRODUCTION, LOGISTIQUE, ACHATS"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Gestion de stocks",
+   "Logiciel d'entrepôt (WMS)",
+   "Organisation du transport",
+   "Amélioration continue",
+   "Encadrement d'équipe"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Licence pro à l'université",
+    "duree": 1,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "Licence pro en alternance",
+    "duree": 1,
+    "frais": 0,
+    "remuneration": 1000
+   },
+   "prive": {
+    "intitule": "Bachelor logistique privé",
+    "duree": 1,
+    "frais": 7500
+   }
+  }
+ },
+ {
+  "id": "infirmiere",
+  "titre": "Infirmière, infirmier",
+  "categorie": "Santé et social",
+  "code_rome": "J1506",
+  "csp": "intermediaires",
+  "salaire_national": true,
+  "note": "Le diplôme d'État d'infirmier n'est pas suivi par InserSup. Les montants affichés sont des estimations, primes comprises, pour l'hôpital public.",
+  "salaire_debutant_net_fallback": 2100,
+  "salaire_q1": null,
+  "salaire_q3": null,
+  "taux_emploi": null,
+  "source_salaire": "estimation",
+  "diplome_reference": null,
+  "diplome_lisible": null,
+  "type_reference": null,
+  "tension_marche": 5,
+  "mots_cles_insersup": {
+   "libelles": [],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Soins techniques",
+   "Calcul de doses",
+   "Transmissions écrites",
+   "Relation au patient",
+   "Gestion des urgences"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "IFSI public",
+    "duree": 3,
+    "frais": 178
+   },
+   "alternance": {
+    "intitule": "IFSI en apprentissage",
+    "duree": 3,
+    "frais": 0,
+    "remuneration": 900
+   },
+   "prive": {
+    "intitule": "IFSI privé",
+    "duree": 3,
+    "frais": 4500
+   }
+  }
+ },
+ {
+  "id": "psychologue",
+  "titre": "Psychologue",
+  "categorie": "Santé et social",
+  "code_rome": "K1104",
+  "csp": "cadres",
+  "salaire_debutant_net_fallback": 2120,
+  "salaire_q1": 1900,
+  "salaire_q3": 2540,
+  "taux_emploi": 76.66,
+  "source_salaire": "insersup",
+  "diplome_reference": "PSYCHOLOGIE",
+  "diplome_lisible": "Psychologie",
+  "type_reference": "Master LMD",
+  "tension_marche": 5,
+  "mots_cles_insersup": {
+   "libelles": [
+    "PSYCHOLOGIE",
+    "PSYCHOLOGIE CLINIQUE, PSYCHOPATHOLOGIE ET PSYCHOLOGIE DE LA SANTE",
+    "PSYCHOLOGIE:PSYCHOPATHOLOGIE CLINIQUE PSYCHANALYTIQUE",
+    "PSYCHOLOGIE SOCIALE, DU TRAVAIL ET DES ORGANISATIONS"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Entretien clinique",
+   "Tests psychométriques",
+   "Rédaction de bilans",
+   "Déontologie",
+   "Travail en équipe pluridisciplinaire"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Master à l'université",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 1050
+   },
+   "prive": {
+    "intitule": "École de psychologues privée",
+    "duree": 2,
+    "frais": 7000,
+    "ecoles": 4
+   }
+  }
+ },
+ {
+  "id": "professeur-des-ecoles",
+  "titre": "Professeur des écoles",
+  "categorie": "Santé et social",
+  "code_rome": "K2106",
+  "csp": "cadres",
+  "salaire_national": true,
+  "salaire_debutant_net_fallback": 2280,
+  "salaire_q1": 2070,
+  "salaire_q3": 2440,
+  "taux_emploi": 92.46,
+  "source_salaire": "insersup",
+  "diplome_reference": "METIERS DE L'ENSEIGNEMENT, DE L'EDUCATION ET DE LA FORMATION (MEEF), 1er DEGRE",
+  "diplome_lisible": "Métiers de l'enseignement, de l'éducation et de la formation (MEEF), 1er degré",
+  "type_reference": "Master MEEF",
+  "tension_marche": 5,
+  "mots_cles_insersup": {
+   "libelles": [
+    "METIERS DE L'ENSEIGNEMENT, DE L'EDUCATION ET DE LA FORMATION (MEEF), 1er DEGRE"
+   ],
+   "specialites_ingenieur": [],
+   "ecoles_de_commerce": false
+  },
+  "competences_cles": [
+   "Didactique du français et des maths",
+   "Gestion de classe",
+   "Différenciation pédagogique",
+   "Relation avec les familles",
+   "Préparation du concours"
+  ],
+  "parcours_types": {
+   "public": {
+    "intitule": "Master MEEF à l'INSPE",
+    "duree": 2,
+    "frais": 255
+   },
+   "alternance": {
+    "intitule": "Master MEEF en alternance",
+    "duree": 2,
+    "frais": 0,
+    "remuneration": 900
+   },
+   "prive": {
+    "intitule": "Préparation privée",
+    "duree": 2,
+    "frais": 6800,
+    "ecoles": 5
+   }
+  }
+ }
+]
