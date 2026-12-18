@@ -6,12 +6,25 @@ Le nom « Bascule » est provisoire.
 
 ## Lancer
 
+Deux façons au choix, qui donnent le même site sur http://localhost:3000.
+
+### Avec Docker (recommandé)
+
+Seul Docker est nécessaire : Python, Node et les données sont préparés dans l'image.
+
 ```bash
-bash install-local.sh      # une seule fois : environnement Python et dépendances du site
-bash bin/run-local.sh      # met les données à jour, puis ouvre http://localhost:3000
+docker build -t bascule .
+docker run -p 3000:3000 bascule
 ```
 
-Il faut `curl`, Python 3.10 ou plus et Node 22. Avec Docker : `docker build -t bascule . && docker run -p 3000:3000 bascule`.
+### Sans Docker
+
+Pour développer sur le projet. Il faut `curl`, Python 3.10 ou plus et Node 22 ; sous Windows, lancer les commandes dans Git Bash.
+
+```bash
+bash install-local.sh      # une seule fois : environnement Python et dépendances du site
+bash bin/run-local.sh      # à chaque lancement : met les données à jour, puis ouvre le site
+```
 
 Les simulations restent dans le navigateur (localStorage) et les liens de partage contiennent tous les réglages.
 
