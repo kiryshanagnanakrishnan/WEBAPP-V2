@@ -2,7 +2,15 @@
 
 Simulateur de rentabilité des études : un métier, une ville, deux parcours, et le mois où le plus cher passe devant.
 
-Le nom « Bascule » est provisoire.
+Une formation plus chère finit-elle par rapporter plus, et à partir de quand ? Bascule compare deux parcours, par exemple une école privée et une alternance. Pour chacun, il calcule mois par mois l'argent accumulé : salaire, frais de scolarité, intérêts du prêt. La « bascule » est le mois où le parcours le plus coûteux passe devant pour de bon.
+
+Les chiffres viennent de données publiques officielles (InserSup, INSEE, carte des loyers, France Travail), mises à jour chaque semaine. L'application propose trois écrans :
+
+- **Duel** : les deux courbes et le mois de la bascule.
+- **Budget** : le reste à vivre dans la ville choisie.
+- **Marché** : la tension de recrutement du métier et les formations qui y mènent.
+
+Projet réalisé par Kiryshana et Tsanta.
 
 ## Lancer
 
