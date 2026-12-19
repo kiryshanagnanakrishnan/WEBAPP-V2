@@ -7,7 +7,11 @@ RUN pip install --no-cache-dir -r pipeline/requirements.txt
 COPY pipeline pipeline
 # Conversion CRLF -> LF des scripts (dépôt extrait sous Windows)
 RUN find pipeline -type f \( -name '*.sh' -o -name '*.conf' \) -exec sed -i 's/\r$//' {} +
-RUN mkdir -p src/data && bash pipeline/bin/run.sh
+COPY src/data src/data
+RUN bash pipeline/bin/run.sh || { \
+      echo "Mise à jour des données impossible : utilisation des fichiers src/data/*.json existants." >&2; \
+      test -s src/data/metiers.json && test -s src/data/formations.json; \
+    }
 
 # 2. Site : compilation avec les données fraîches
 FROM node:22-slim AS site

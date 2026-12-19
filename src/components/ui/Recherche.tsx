@@ -61,9 +61,9 @@ export function Recherche<T extends Option>({ label, placeholder, options, onSai
         />
       </div>
       {ouvert && (
-        <div ref={menu} popover="manual" className="fixed inset-auto isolate m-0 flex flex-col overflow-hidden rounded-3xl border-0 bg-transparent p-0 text-encre shadow-petite">
+        <div ref={menu} popover="manual" className="fixed inset-auto isolate m-0 flex h-auto flex-col overflow-hidden rounded-3xl border-0 bg-transparent p-0 text-encre shadow-petite">
           <Verre classe="verre-dense" flou={24} />
-          <ul ref={liste} id={`${id}-liste`} role="listbox" aria-label={label} className="min-h-0 flex-1 empty:hidden overflow-y-auto overscroll-contain scroll-pb-5 mask-[linear-gradient(#000_calc(100%-1rem),transparent)] p-1.5 pb-4">
+          <ul ref={liste} id={`${id}-liste`} role="listbox" aria-label={label} className="min-h-0 flex-initial empty:hidden overflow-y-auto overscroll-contain scroll-pb-5 mask-[linear-gradient(#000_calc(100%-1rem),transparent)] p-1.5 pb-4">
             {options.map((o, i) => (
               <li
                 key={o.id} id={`${id}-${i}`} role="option" aria-selected={o.titre === selection}
