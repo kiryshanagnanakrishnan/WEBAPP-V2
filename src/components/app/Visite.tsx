@@ -10,7 +10,7 @@ import { useApp } from "./etat";
 
 const DUREE = 8000;
 
-/** Visite guidée : un vrai scénario calculé en direct, pas une vidéo. */
+/** Visite guidée : scénario de démonstration calculé en direct. */
 export function Visite({ onFin }: { onFin: () => void }) {
   const { agir } = useApp();
   const [i, setI] = useState(0);

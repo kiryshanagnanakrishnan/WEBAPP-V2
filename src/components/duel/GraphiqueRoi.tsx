@@ -17,7 +17,7 @@ function graduations(min: number, max: number, voulu = 5) {
 
 interface Point { mois: number; a: number; b: number }
 
-/** Les deux courbes superposées sur un seul axe : c'est ici que se lit le croisement. */
+/** Les deux courbes de patrimoine superposées sur un seul axe. */
 export function GraphiqueRoi({ resultat, places, noms, mois, onMois }: { resultat: Duel; places: Place[] | null; noms: { a: string; b: string }; mois: number; onMois: (m: number) => void }) {
   const [tableau, setTableau] = useState(false);
   const { a, b, horizon, verdict } = resultat;

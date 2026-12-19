@@ -3,7 +3,7 @@ import type { Duel } from "@/lib/finance";
 import { enPhrase, euros } from "@/lib/format";
 import { enContrat } from "@/lib/parcours";
 
-/** Feuille de route déduite de la simulation, pas une liste générique. */
+/** Étapes conseillées, déduites de la simulation. */
 export function etapesPour(e: Etat, r: Duel): string[] {
   const { metier, ville, a, b } = e;
   if (!metier || !ville || !a || !b) return [];

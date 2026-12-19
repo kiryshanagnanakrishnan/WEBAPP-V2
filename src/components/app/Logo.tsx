@@ -2,7 +2,7 @@
 
 import { motion } from "motion/react";
 
-/** Deux courbes qui se croisent : l'instant où un parcours passe devant l'autre. */
+/** Logo : deux courbes qui se croisent, comme les deux parcours au moment de la bascule. */
 export function Logo({ taille = 28 }: { taille?: number }) {
   const trait = { fill: "none", strokeWidth: 4, strokeLinecap: "round" as const };
   return (

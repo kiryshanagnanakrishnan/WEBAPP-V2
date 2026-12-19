@@ -27,7 +27,7 @@ export function Entete({ onTiroir, onPalette }: { onTiroir: () => void; onPalett
     <header
       className="ecran pointer-events-none fixed inset-x-0 top-0 z-50 *:pointer-events-auto"
     >
-      {/* Le contenu se dissout sous les capsules au lieu de buter sur une barre. */}
+      {/* Dégradé de fond sous l'en-tête */}
       {!accueil && <div aria-hidden className="pointer-events-none! absolute inset-x-0 top-0 -z-10 h-24 bg-linear-to-b from-fond via-fond/80 to-transparent" />}
       <div className="pointer-events-none! relative mx-auto flex h-[4.75rem] max-w-[1360px] items-center gap-2 px-4 *:pointer-events-auto sm:px-8">
         <div className="relative isolate flex min-w-0 items-center rounded-full px-1">

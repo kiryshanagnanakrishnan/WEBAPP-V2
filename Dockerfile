@@ -5,7 +5,7 @@ WORKDIR /app
 COPY pipeline/requirements.txt pipeline/requirements.txt
 RUN pip install --no-cache-dir -r pipeline/requirements.txt
 COPY pipeline pipeline
-# Filet de sécurité si le dépôt a été extrait sous Windows en CRLF
+# Conversion CRLF -> LF des scripts (dépôt extrait sous Windows)
 RUN find pipeline -type f \( -name '*.sh' -o -name '*.conf' \) -exec sed -i 's/\r$//' {} +
 RUN mkdir -p src/data && bash pipeline/bin/run.sh
 

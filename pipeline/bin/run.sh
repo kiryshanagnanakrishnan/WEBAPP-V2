@@ -1,5 +1,5 @@
 #!/bin/bash
-# Enchaîne les quatre modules. Aucun calcul ici : chaque module sait faire une seule chose.
+# Enchaîne les quatre modules dans l'ordre, sans calcul propre.
 #   bash pipeline/bin/run.sh                        tout, en réutilisant les fichiers récents
 #   bash pipeline/bin/run.sh --forcer               retélécharge toutes les sources
 #   bash pipeline/bin/run.sh --depuis chargement    reprend à une étape

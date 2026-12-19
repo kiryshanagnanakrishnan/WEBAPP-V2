@@ -37,7 +37,7 @@ const doux = (x: number) => (x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x));
 const entreDeux = (a: number, b: number, v: number) => doux((v - a) / (b - a));
 const accelere = (x: number) => (x < 0.5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2);
 
-/** Mer, terres et encres des deux thèmes, dans l'esprit d'un plan : le pays choisi ressort, le reste s'efface. */
+/** Couleurs de la mer, des terres et des textes pour les deux thèmes ; le pays choisi est mis en avant. */
 const THEMES = {
   clair: { mer: [150, 207, 242], voisin: "#dcebc8", frontiere: "rgba(148, 112, 160, 0.45)", france: "#ffffff", trait: "rgba(60, 60, 67, 0.2)", encre: "#1d1d1f", halo: "rgba(255, 255, 255, 0.92)", ombre: "rgba(16, 66, 110, 0.28)" },
   sombre: { mer: [16, 50, 84], voisin: "#26382f", frontiere: "rgba(206, 180, 220, 0.22)", france: "#46494f", trait: "rgba(255, 255, 255, 0.16)", encre: "#f5f5f7", halo: "rgba(40, 42, 46, 0.92)", ombre: "rgba(0, 0, 0, 0.6)" },

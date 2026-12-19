@@ -5,8 +5,7 @@ import "./globals.css";
 // San Francisco sur les appareils Apple ; Inter, la plus proche, n'est téléchargée que sur les autres.
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"], preload: false });
 
-// Adresse publique du site, pour les images de partage : SITE_URL si elle est définie,
-// sinon le domaine de production fourni par Vercel.
+// Adresse publique du site (SITE_URL ou domaine Vercel), utilisée pour les images de partage.
 const DOMAINE_VERCEL = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 const ADRESSE =
   process.env.SITE_URL || (DOMAINE_VERCEL ? `https://${DOMAINE_VERCEL}` : "http://localhost:3000");

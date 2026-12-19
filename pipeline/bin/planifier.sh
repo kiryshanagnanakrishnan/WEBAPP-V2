@@ -1,7 +1,7 @@
 #!/bin/bash
 # Automatisation : un passage complet chaque lundi à 6 h.
 #   bash pipeline/bin/planifier.sh               affiche la ligne cron, ne change rien
-#   bash pipeline/bin/planifier.sh --installer   l'ajoute à votre crontab
+#   bash pipeline/bin/planifier.sh --installer   l'ajoute à la crontab
 #   bash pipeline/bin/planifier.sh --retirer     l'enlève
 source "$(dirname "$0")/commun.sh"
 MARQUE="# bascule-pipeline"

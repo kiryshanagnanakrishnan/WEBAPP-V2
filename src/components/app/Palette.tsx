@@ -13,7 +13,7 @@ import { useActions } from "./useActions";
 
 interface Commande { id: string; titre: string; groupe: string; faire: () => void }
 
-/** Ouverte au clavier des dizaines de fois par jour : aucune animation, elle doit être instantanée. */
+/** Palette de commandes ouverte au clavier, sans animation. */
 export function Palette({ ouvert, onFermer, onTiroir }: { ouvert: boolean; onFermer: () => void; onTiroir: () => void }) {
   return (
     <Dialogue ouvert={ouvert} onFermer={onFermer} label="Recherche rapide" className="mx-auto mt-[12dvh] mb-0 w-[min(38rem,calc(100vw-2rem))] rounded-[1.75rem] bg-transparent p-0 shadow-petite">

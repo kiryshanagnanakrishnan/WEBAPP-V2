@@ -1,5 +1,5 @@
 #!/bin/bash
-# Installe tout ce qu'il faut sur un poste neuf : environnement Python, puis dépendances du site.
+# Installation locale : environnement Python, puis dépendances du site.
 set -euo pipefail
 cd "$(dirname "$0")"
 for outil in curl python3 node npm; do

@@ -9,7 +9,7 @@ import { duree, eurosSignes } from "@/lib/format";
 import type { Parcours } from "@/types";
 import { sansSalaire } from "./verdict";
 
-/** Le verdict tient-il si la sortie d'école se passe mal ? Une frise par imprévu, même échelle. */
+/** Effet de chaque imprévu sur le verdict : une frise par imprévu, à la même échelle. */
 export function Imprevus({ a, b, resultat }: { a: Parcours; b: Parcours; resultat: Duel }) {
   const { cher, moisApresDiplome, moisRepere, statut, ecartFinal } = resultat.verdict;
   const recul = resultat.horizon - moisRepere;

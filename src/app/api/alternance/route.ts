@@ -2,7 +2,7 @@ import type { NextRequest } from "next/server";
 
 /**
  * Offres d'alternance via l'API officielle (api.apprentissage.beta.gouv.fr).
- * Prêt à l'emploi : ajoutez LBA_API_KEY dans .env.local. Sans clé, la route répond 501
+ * Nécessite LBA_API_KEY (.env.local). Sans clé, la route répond 501
  * et l'interface garde les liens directs vers La bonne alternance.
  */
 const API = "https://api.apprentissage.beta.gouv.fr/api/job/v1/search";

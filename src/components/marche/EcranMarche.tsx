@@ -11,7 +11,7 @@ import type { Metier, Ville } from "@/types";
 import { ClassementFormations } from "./ClassementFormations";
 import { KpiMarche } from "./KpiMarche";
 
-/** Le marché en une phrase : ce que pèse le loyer, et qui a la main entre candidats et employeurs. */
+/** Résumé du marché local : part du loyer dans le salaire et tension de recrutement. */
 function phraseMarche(metier: Metier, ville: Ville) {
   const loyer = loyerEstime(ville, "studio");
   const ratio = loyer ? salaireLocal(metier, ville.departement).montant / loyer : null;

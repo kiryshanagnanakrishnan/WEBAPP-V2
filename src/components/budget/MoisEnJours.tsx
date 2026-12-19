@@ -27,7 +27,7 @@ export function joursParPoste(r: ResteAVivre): Record<Poste, number> {
   return Object.fromEntries(cles.map((k, i) => [k, jours[i]])) as Record<Poste, number>;
 }
 
-/** Le salaire découpé en jours : on voit pour qui l'on travaille, et jusqu'à quand. */
+/** Salaire du mois converti en jours de travail par poste de dépense. */
 export function MoisEnJours({ r }: { r: ResteAVivre }) {
   const reduit = useReducedMotion();
   const jours = joursParPoste(r);

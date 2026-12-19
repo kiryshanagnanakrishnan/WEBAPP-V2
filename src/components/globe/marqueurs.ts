@@ -3,7 +3,7 @@ import { VILLES, salaireLocal } from "@/lib/donnees";
 import type { Budget, Metier } from "@/types";
 import type { Marqueur } from "./moteur";
 
-/** Reste à vivre du métier dans chaque grande ville : la carte aide déjà à choisir. */
+/** Reste à vivre du métier dans chaque grande ville. */
 export function villesPour(metier: Metier | null, budget: Budget = BUDGET_DEFAUT) {
   const lignes = VILLES.map((ville) => ({
     ville,

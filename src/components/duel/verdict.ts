@@ -9,7 +9,7 @@ const centaines = (v: number) => euros(Math.round(Math.abs(v) / 100) * 100);
 /** Une école privée sans salaire publié : la courbe reprend celui du public, elle ne prouve donc rien sur l'école. */
 export const sansSalaire = (p: Parcours) => p.type === "prive" && p.sourceSalaire === "estimation";
 
-/** Une phrase, un chiffre : ce qu'il faut retenir du duel. */
+/** Titre et chiffre clé du verdict du duel. */
 export function phraseVerdict(r: Duel, a: Parcours, b: Parcours) {
   const v = verdictChiffre(r, a, b);
   const [ca, cb] = [enContrat(a), enContrat(b)];
@@ -64,7 +64,7 @@ function verdictChiffre(r: Duel, a: Parcours, b: Parcours) {
 
   if (a.fraisAnnuels === b.fraisAnnuels && Math.abs(ecartFinal) < 1)
     return { titre: "Égalité parfaite entre les deux parcours", detail: "Changez un réglage pour les départager.", ton: "neutre" as const };
-  // Sans salaire publié, dire « rentable » ou « pas rentable » serait inventer une réponse : on donne le salaire à vérifier auprès de l'école.
+  // Sans salaire publié pour ce type d'école, on indique le salaire à vérifier auprès de l'école.
   if (sansSalaire(p)) {
     const face = cher === "a" ? b : a, { salaireMin } = seuils(p, face, r.horizon - moisRepere);
     const pourquoi = "Trop peu d'écoles de ce type publient un salaire : demandez-lui le sien.";

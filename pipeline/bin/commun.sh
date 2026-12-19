@@ -1,4 +1,4 @@
-# Réglages partagés par les modules. À charger avec `source`, jamais à lancer seul.
+# Réglages partagés par les modules, chargés avec `source`.
 set -euo pipefail
 
 PIPELINE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
