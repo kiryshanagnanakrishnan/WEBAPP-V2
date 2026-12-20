@@ -7,6 +7,7 @@ import { EcranBudget } from "@/components/budget/EcranBudget";
 import { EcranDuel } from "@/components/duel/EcranDuel";
 import { EcranMarche } from "@/components/marche/EcranMarche";
 import { pose } from "@/components/ui/mouvement";
+import { Avertissement } from "./Avertissement";
 import { FournisseurAvis } from "./Avis";
 import { Entete, ETAPES } from "./Entete";
 import { FournisseurApp, useApp } from "./etat";
@@ -64,6 +65,7 @@ function Contenu() {
       <Tiroir ouvert={tiroir} onFermer={() => setTiroir(false)} />
       <Palette ouvert={palette} onFermer={() => setPalette(false)} onTiroir={ouvrirTiroir} />
       <AnimatePresence>{visite && <Visite onFin={finVisite} />}</AnimatePresence>
+      {vue === "lieu" && <Avertissement />}
       <FeuilleImprimable />
     </>
   );
