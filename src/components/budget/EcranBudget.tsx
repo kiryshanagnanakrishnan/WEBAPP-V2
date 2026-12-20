@@ -89,7 +89,7 @@ export function EcranBudget() {
 
       {r && (
         <section className="mt-16" aria-labelledby="titre-villes">
-          <h2 id="titre-villes" className="text-3xl">{alternatives.length ? "Où ce métier vous laisse plus" : "Vous êtes déjà au mieux"}</h2>
+          <h2 id="titre-villes" className="text-3xl">{alternatives.length ? "Où ce métier vous offre un meilleur reste à vivre ?" : "Vous êtes déjà au mieux"}</h2>
           <p className="mt-2 max-w-[62ch] text-encre-2">
             {alternatives.length ? "Même métier, même logement. Le salaire suit le niveau de chaque département, le loyer celui de la commune." : "Aucune des 40 plus grandes villes ne laisse davantage avec ces réglages."}
           </p>
