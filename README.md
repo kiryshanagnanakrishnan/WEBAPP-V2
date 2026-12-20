@@ -53,7 +53,7 @@ Sources ouvertes ──▶ EXTRACTION ──▶ donnees/brutes ──▶ CHARGEM
 | `pipeline/extraction` | Un script `curl` par source | Modifier un fichier reçu |
 | `pipeline/chargement` | Formats, accents, valeurs secrètes | Calculer un indicateur |
 | `pipeline/transformation` | Un programme par indicateur | Écrire dans la base nettoyée, ouverte en lecture seule |
-| `pipeline/exposition` | Seize contrôles, puis l'export JSON | Publier si un contrôle échoue |
+| `pipeline/exposition` | Dix-neuf contrôles, puis l'export JSON | Publier si un contrôle échoue |
 
 ```bash
 npm run donnees                                    # réutilise les fichiers de moins de 7 jours
