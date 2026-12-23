@@ -10,7 +10,7 @@ Les chiffres viennent de données publiques officielles (InserSup, INSEE, carte 
 - **Budget** : le reste à vivre dans la ville choisie.
 - **Marché** : la tension de recrutement du métier et les formations qui y mènent.
 
-Projet réalisé par Kiryshana et Tsanta dans le cadre du cours d'initiation au DevOps (Master 2 MOSEF). Le rapport de projet, en PDF, est dans [`rapport/`](rapport/).
+Projet réalisé par Kiryshana et Tsanta dans le cadre du cours d'initiation au DevOps (Master 2 MOSEF).
 
 Sommaire : [Lancer](#lancer) · [Architecture](#architecture) · [Vérifier](#vérifier) · [Travail en équipe et intégration continue](#travail-en-équipe-et-intégration-continue) · [Données](#données) · [Hypothèses à connaître](#hypothèses-à-connaître) · [Où est quoi](#où-est-quoi)
 
