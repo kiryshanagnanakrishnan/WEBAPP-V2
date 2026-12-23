@@ -20,7 +20,13 @@ Deux façons au choix, qui donnent le même site sur http://localhost:3000.
 
 ### Avec Docker (recommandé)
 
-Seul Docker est nécessaire : Python, Node et les données sont préparés dans l'image.
+Seuls Git et Docker sont nécessaires : Python, Node et les données sont préparés dans l'image. Depuis zéro, une seule ligne télécharge le projet, construit l'image et lance le site :
+
+```bash
+git clone https://github.com/kiryshanagnanakrishnan/WEBAPP-V2.git && cd WEBAPP-V2 && docker build -t bascule . && docker run -p 3000:3000 bascule
+```
+
+Puis ouvrir http://localhost:3000. Si le dépôt est déjà cloné, depuis son dossier :
 
 ```bash
 docker build -t bascule .
