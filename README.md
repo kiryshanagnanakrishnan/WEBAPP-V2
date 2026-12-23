@@ -1,6 +1,6 @@
 # Bascule
 
-Simulateur de rentabilité des études : un métier, une ville, deux parcours, et le mois où le plus cher passe devant.
+Bascule est une application web qui estime la rentabilité d'une formation de l'enseignement supérieur français : ce qu'elle coûte (frais de scolarité, intérêts d'un prêt) et ce qu'elle rapporte (salaire observé à la sortie). Elle calcule aussi ce qu'il reste pour vivre dans la ville choisie, une fois le loyer payé. Elle répond à un besoin peu couvert : les lycéens et leurs familles choisissent une formation sans pouvoir comparer son coût à son débouché, et les conseillers d'orientation manquent d'un outil neutre pour les accompagner.
 
 Une formation plus chère finit-elle par rapporter plus, et à partir de quand ? Bascule compare deux parcours, par exemple une école privée et une alternance. Pour chacun, il calcule mois par mois l'argent accumulé : salaire, frais de scolarité, intérêts du prêt. La « bascule » est le mois où le parcours le plus coûteux passe devant pour de bon.
 
@@ -10,7 +10,7 @@ Les chiffres viennent de données publiques officielles (InserSup, INSEE, carte 
 - **Budget** : le reste à vivre dans la ville choisie.
 - **Marché** : la tension de recrutement du métier et les formations qui y mènent.
 
-Projet réalisé par Kiryshana et Tsanta dans le cadre du cours d'initiation au DevOps (Master 2 MOSEF).
+Projet réalisé par Kiryshana et Tsanta dans le cadre du cours d'initiation au DevOps (Master 2 MOSEF). Le rapport de projet (PDF) est envoyé par mail, avec le lien de ce dépôt.
 
 Sommaire : [Lancer](#lancer) · [Architecture](#architecture) · [Vérifier](#vérifier) · [Travail en équipe et intégration continue](#travail-en-équipe-et-intégration-continue) · [Données](#données) · [Hypothèses à connaître](#hypothèses-à-connaître) · [Où est quoi](#où-est-quoi)
 
